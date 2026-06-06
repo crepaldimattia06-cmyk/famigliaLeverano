@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Spese Famiglia">
+  <rect width="512" height="512" rx="104" fill="#0f6b6f"/>
+  <path d="M104 178c0-24 20-44 44-44h216c24 0 44 20 44 44v154c0 24-20 44-44 44H148c-24 0-44-20-44-44V178z" fill="#ffffff"/>
+  <path d="M142 207h220v34H142v-34zm0 70h76v62h-76v-62zm101 0h76v62h-76v-62zm101 0h20v62h-20v-62z" fill="#d94848"/>
+  <path d="M142 207h220v34H142v-34zm101 70h76v62h-76v-62z" fill="#21845b"/>
+  <path d="M154 144v-28h48v28h-48zm156 0v-28h48v28h-48z" fill="#ffffff"/>
+  <circle cx="181" cy="308" r="13" fill="#ffffff"/>
+  <circle cx="282" cy="308" r="13" fill="#ffffff"/>
+</svg>
